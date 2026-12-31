@@ -20,7 +20,7 @@
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "fflate": "^0.8.3",
-    "next": "16.3.6",
+    "next": "16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "sucrase": "3.35.1",
@@ -32,7 +32,7 @@
     "@types/react-dom": "19.3.0",
     "esbuild": "0.28.2",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.3.6",
+    "eslint-config-next": "16.5.3",
     "tsx": "4.23.15",
     "typescript": "6.0.3"
   }
